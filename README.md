@@ -1,6 +1,6 @@
 ## Hi, I'm Alex
 
-Full-stack developer at Advisable, in Patras, Greece. I build across the whole path a request
+Full-stack software engineer at Advisable, in Patras, Greece. I build across the whole path a request
 takes: the page in the browser, the API behind it, and the production system where it has to
 actually work.
 
