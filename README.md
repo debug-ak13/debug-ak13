@@ -20,6 +20,13 @@ civic projects. Someone reports a problem in plain language, in any language. Te
 issue, a proposed fix and a reply, and nothing is posted until a maintainer approves it. It runs on
 a local model through Ollama. *Open source, MPL-2.0.*
 
+**[Every Language Read](https://github.com/debug-ak13/every-language-read)**: a control and review
+layer for AI-assisted language work, not a translation app. A language community writes rules for
+each language and task: whether AI may help, under which conditions, and who must check the result.
+A deterministic rules engine applies them before any model is called, every machine result goes to
+a person, and each decision is logged. *Early demonstrator on synthetic data; no community has used
+or endorsed it yet. Open source, MPL-2.0.*
+
 **Direct Booking Concierge**: an AI concierge for independent hotels. It answers guests only from
 facts the owner approved and sends them to the hotel's own booking engine. *Private.*
 
